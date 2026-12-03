@@ -172,9 +172,10 @@
       margin: 0; font: 500 clamp(32px, 4vw, 48px)/1.1 var(--display);
     }
     .contributors-grid {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
+      display: grid; grid-template-columns: minmax(0, 760px); gap: 22px;
     }
     .contributor-card {
+      display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center;
       min-width: 0; border: 1px solid var(--line); background: rgba(255,255,255,.015);
       border-radius: 16px; overflow: hidden;
     }
@@ -216,6 +217,7 @@
       .review-grid { grid-template-columns: 1fr; }
       .contributors { padding: 42px 0; }
       .contributors-grid { grid-template-columns: 1fr; }
+      .contributor-card { grid-template-columns: 1fr; }
       .contributor-photo, .contributor-placeholder { min-height: 290px; }
       .closing { align-items: flex-start; flex-direction: column; padding: 27px 0; }
     }
@@ -326,8 +328,8 @@
 
     <section class="contributors" id="emegi-gecenler" aria-labelledby="contributors-title">
       <div class="contributors-header">
-        <p class="section-tag">Emeği geçenler</p>
-        <h2 id="contributors-title">Bu yolculuğa katkı verenler</h2>
+        <p class="section-tag">Kurucu</p>
+        <h2 id="contributors-title">FocusPath'in kurucusu</h2>
       </div>
 
       <div class="contributors-grid">
@@ -335,15 +337,7 @@
           <img class="contributor-photo" src="yigit-efe-bay.png" alt="FocusPath kurucusu Yiğit Efe Bay">
           <div class="contributor-copy">
             <h3>Yiğit Efe Bay</h3>
-            <p>FocusPath'i basit ama güçlü bir fikirle hayata geçirdi: odağını bulduğunda, kendi yolunu da çizebilirsin.</p>
-          </div>
-        </article>
-
-        <article class="contributor-card">
-          <img class="contributor-photo" src="WhatsApp Image 2026-11-01 at 17.15.54.jpeg" alt="Netora kurucusu Ahmet Egehan Buğday">
-          <div class="contributor-copy">
-            <h3>Ahmet Egehan Buğday</h3>
-            <p>Netora'da çalışıyor.</p>
+            <p>FocusPath'in kurucusu ve geliştiricisi Yiğit Efe Bay, insanların dikkatlerini toparlayıp kendi hedeflerine odaklanmalarına yardımcı olmak için FocusPath'i hayata geçirdi.</p>
           </div>
         </article>
       </div>

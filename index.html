@@ -163,6 +163,25 @@
     .proof-item:last-child { border-right:0; }
     .proof-item strong { font:600 25px var(--display); color:var(--lime); }
     .proof-item span { max-width:130px; color:var(--muted); font-size:12px; line-height:1.5; }
+    .apps { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .apps-header { margin-bottom: 26px; }
+    .apps-header .section-tag { margin: 0 0 10px; }
+    .apps-header h2 { margin: 0; font: 500 clamp(30px, 4vw, 44px)/1.1 var(--display); }
+    .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .app-card {
+      display: flex; align-items: center; gap: 20px; min-height: 160px; padding: 24px;
+      border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.025);
+    }
+    .app-icon {
+      width: 76px; height: 76px; flex: 0 0 auto; display: grid; place-items: center;
+      border-radius: 20px; object-fit: cover;
+    }
+    .app-card-copy { min-width: 0; }
+    .app-card-copy small { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+    .app-card-copy h3 { margin: 5px 0 0; font: 600 23px var(--display); }
+    .app-card-copy p { margin: 7px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .app-card-link { display: inline-block; margin-top: 12px; color: var(--lime); font-size: 13px; font-weight: 700; text-decoration: none; }
+    .app-card-link:hover { color: #e3ff91; }
     .manifesto {
       border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
       display: grid; grid-template-columns: .7fr 1.3fr; gap: 42px; padding: 55px 0 60px;
@@ -248,6 +267,9 @@
       .proof-strip { grid-template-columns: 1fr; }
       .proof-item { min-height: 72px; border-right: 0; border-bottom: 1px solid var(--line); }
       .proof-item:last-child { border-bottom: 0; }
+      .apps { padding: 46px 0; }
+      .app-grid { grid-template-columns: 1fr; gap: 14px; }
+      .app-card { min-height: 140px; padding: 20px; }
       .manifesto { grid-template-columns: 1fr; gap: 16px; padding: 34px 0 40px; }
       .reviews { padding-top: 46px; }
       .reviews-header { align-items: flex-start; flex-direction: column; }
@@ -284,6 +306,7 @@
     </a>
     <nav class="nav" aria-label="Ana navigasyon">
       <a class="nav-link" href="#hakkinda">FocusPath nedir?</a>
+      <a class="nav-link" href="#uygulamalarim">Uygulamalarım</a>
       <a class="nav-link" href="#yorumlar">Yorumlar</a>
       <a class="nav-button" href="#kurucu">Hakkımızda</a>
     </nav>
@@ -340,6 +363,32 @@
       <div class="proof-item"><strong>25 dk</strong><span>Zihnini tek işe odakla</span></div>
       <div class="proof-item"><strong>7 gün</strong><span>Rutinini güçlendirmeye başla</span></div>
       <div class="proof-item"><strong>Oyun</strong><span>İlerlemeyi keyifli hale getir</span></div>
+    </section>
+
+    <section class="apps" id="uygulamalarim" aria-labelledby="apps-title">
+      <div class="apps-header">
+        <p class="section-tag">Ürünlerim</p>
+        <h2 id="apps-title">Uygulamalarım</h2>
+      </div>
+      <div class="app-grid">
+        <article class="app-card">
+          <img class="app-icon" src="focuspath-icon.png" alt="FocusPath simgesi">
+          <div class="app-card-copy">
+            <small>ODAKLANMA</small>
+            <h3>FocusPath: Odaklanma</h3>
+            <p>Dikkatini toparla ve kendi yoluna odaklan.</p>
+            <a class="app-card-link" href="https://play.google.com/store/apps/details?id=com.focuspath.app" target="_blank" rel="noopener noreferrer">Uygulamayı keşfet ↗</a>
+          </div>
+        </article>
+        <article class="app-card">
+          <img class="app-icon" src="netora-icon-1024.png" alt="Netora simgesi">
+          <div class="app-card-copy">
+            <small>UYGULAMA</small>
+            <h3>Netora</h3>
+            <p>Şu an kapalı testte, yakında sizlerle.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="manifesto" id="hakkinda" aria-labelledby="about-title">
